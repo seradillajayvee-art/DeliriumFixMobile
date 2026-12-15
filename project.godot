@@ -20,7 +20,7 @@ PCBindings="*res://scripts/pc_bindings.gd"
 window/size/viewport_width=1280
 window/size/viewport_height=720
 window/stretch/mode="canvas_items"
-window/handheld/orientation=6
+window/handheld/orientation=4
 [rendering]
 
 textures/vram_compression/import_etc2_astc=true
