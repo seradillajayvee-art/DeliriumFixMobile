@@ -374,6 +374,7 @@ var mechanisms
 func _ready() -> void:
 	var startup_begin:int=Time.get_ticks_msec()
 	presentation_settings=PresentationSettings.new()
+	presentation_settings.apply_orientation()
 	GlassUI.set_blur_enabled(bool(presentation_settings.values.ui_blur))
 	# Schedule the frontend even if a native SDK fails to initialize.
 	if DisplayServer.get_name()=="headless" or "--studio-direct" in OS.get_cmdline_user_args():frontend_active=false
